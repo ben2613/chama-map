@@ -37,7 +37,6 @@ Use `<DynamicMetadata />` in `App.tsx` with optional overrides for custom title,
 - Multi-language UI (EN / JA)
 - Spot search (top-left)
 - Checklist / progress visualization — **planned**
-- Fan-submitted media — **under consideration**
 - Manual content via Google My Maps — **in use**
 
 See [docs/PRODUCT.md](./docs/PRODUCT.md) for full product context.
